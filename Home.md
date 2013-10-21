@@ -1,1 +1,1 @@
-* [Installing from sources](InstallFromSources)
+* [Installing from sources](wiki/InstallFromSources)
