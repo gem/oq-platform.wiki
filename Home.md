@@ -1,1 +1,1 @@
-Welcome to the oq-platform wiki!
+* [Installing from sources](InstallFromSources)
