@@ -111,7 +111,7 @@ EOF
 ```bash
 vim /etc/nginx/sites-available/oq-platform
 ```
-See https://github.com/gem/oq-platform/wiki/nginx-templates
+See https://github.com/gem/oq-platform/wiki/nginx-template
 
 ```bash
 cd /etc/nginx/sites-enabled
