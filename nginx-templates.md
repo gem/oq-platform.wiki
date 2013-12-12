@@ -1,3 +1,4 @@
+```nginx
 server {
 	listen   80; ## listen for ipv4; this line is default and implied
 
@@ -54,3 +55,4 @@ server {
 		deny all;
 	}
 }
+```
