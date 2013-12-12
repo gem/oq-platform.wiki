@@ -16,11 +16,11 @@ except ImportError:
     warnings.warn('Global Exposure Database (GED) configuration not found!',
                   ImportWarning)
 
-SITEURL = 'http://platform-dev/'
+SITEURL = 'http://oq-platform/'
 
 OQ_ENGINE_SERVER_URLS = {
-    'run_hazard_calc_form': 'http://platform-dev:8800/v1/calc/hazard/run',
-    'run_risk_calc_form': 'http://platform-dev:8800/v1/calc/risk/run',
+    'run_hazard_calc_form': 'http://oq-platform:8800/v1/calc/hazard/run',
+    'run_risk_calc_form': 'http://oq-platform:8800/v1/calc/risk/run',
 }
 THIRD_PARTY_URLS = {
     'leaflet_base_map': (
@@ -117,5 +117,5 @@ PYCSW = {
 }
 
 ## Array key in ENGINE SERVER local_settings.py
-OQ_ENGINE_SERVER_DATABASE = "platform-dev"
+OQ_ENGINE_SERVER_DATABASE = "oq-platform"
 ```
