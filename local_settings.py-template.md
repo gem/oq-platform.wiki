@@ -1,5 +1,3 @@
-# local_settings.py template for GeoNode 2
-
 ```python
 DATABASES = {
     'default': {
