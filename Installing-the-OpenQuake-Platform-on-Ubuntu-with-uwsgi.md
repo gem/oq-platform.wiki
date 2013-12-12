@@ -69,7 +69,7 @@ Change `<baseUrl>http://localhost:8000/</baseUrl>` to `<baseUrl>http://localhost
 ## Modify paver to not start django webserver
 ```bash
 cd ~/oq-platform/openquakeplatform
-vim pavements.py
+vim pavement.py
 ```
 Comment lines `302,303`
 
