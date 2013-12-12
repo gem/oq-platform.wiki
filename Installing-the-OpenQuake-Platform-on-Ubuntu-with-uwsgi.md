@@ -1,3 +1,5 @@
+These are the main steps to install the OpenQuake Platform on Ubuntu 12.04 LTS with nginx and uwsgi
+
 ## Install the base dependencies
 
 ```bash
