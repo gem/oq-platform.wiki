@@ -94,12 +94,7 @@ sudo apt-get install nginx uwsgi uwsgi-plugin-python
 ```bash
 cat <<'EOF' > /etc/nginx/conf.d/proxy.conf
 client_max_body_size        100m;
-connect_timeout             1200;
-read_timeout                1200;
 send_timeout                1200;
-proxy_connect_timeout       1200;
-proxy_send_timeout          1200;
-proxy_read_timeout          1200;
 proxy_connect_timeout       1200;
 proxy_send_timeout          1200;
 proxy_read_timeout          1200;
