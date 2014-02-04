@@ -1,0 +1,67 @@
+These are the main steps to install the OpenQuake Platform on Ubuntu 12.04 LTS using the Django development server
+
+## Install the base dependencies
+
+```bash
+sudo apt-get install build-essential python-dev python-virtualenv git postgresql-9.1 postgresql-server-dev-9.1 postgresql-9.1-postgis openjdk-7-jre libxml2 libxml2-dev libxslt1-dev libxslt1.1 libblas-dev liblapack-dev curl wget
+```
+
+## Change the PostgreSQL configuration
+
+In `pg_hba.conf` add/change:
+
+```
+local   all             all                                     trust
+host    all             all             10.0.3.0/24             md5
+```
+Where 10.0.3.0/24 is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
+
+
+In `pgostgresql.conf` change:
+
+`listen_addresses = '*'`
+
+Then restart PostgreSQL
+
+## Clone the GitHub repo and sub-modules
+```bash
+git clone -b geonode2-integration http://github.com/gem/oq-platform.git
+cd ~/oq-platform
+git submodule init
+git submodule update
+```
+
+## Create the virtualenv
+```bash
+cd ~/oq-platform
+virtualenv platform-env
+. platform-env/bin/activate
+```
+
+## Install the software local dependencies
+```bash
+cd ~/oq-platform
+pip install -e openquakeplatform
+```
+
+## Execute bootstrap
+```bash
+cd ~/oq-platform/openquakeplatform
+fab bootstrap
+```
+And follow given instructions. At the end
+```bash
+fab stop
+```
+
+## Change the python configuration
+```bash
+cd ~/oq-platform/openquakeplatform/openquakeplatform
+vim local_settings.py
+```
+See https://github.com/gem/oq-platform/wiki/local_settings.py-template
+
+## Start GeoServer and Django webserver
+```bash
+fab start
+```
