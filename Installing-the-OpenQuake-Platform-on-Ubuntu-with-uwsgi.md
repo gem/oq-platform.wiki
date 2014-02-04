@@ -14,6 +14,8 @@ In `pg_hba.conf` add/change:
 local   all             all                                     trust
 host    all             all             10.0.3.0/24             md5
 ```
+Where 10.0.3.0/24 is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
+
 
 In `pgostgresql.conf` change:
 
