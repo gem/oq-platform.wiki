@@ -8,7 +8,7 @@ sudo apt-get install build-essential python-dev python-virtualenv git postgresql
 
 ## Change the PostgreSQL configuration
 
-In `pg_hba.conf` add/change:
+On top the `pg_hba.conf` add:
 
 ```
 local   all             all                                     trust
