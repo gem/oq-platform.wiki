@@ -14,7 +14,7 @@ In `pg_hba.conf` add/change:
 local   all             all                                     trust
 host    all             all             <cidr-address>          md5
 ```
-Where <cidr-address> (i.e.: 10.0.3.0/24) is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
+Where **&lt;cidr-address&gt;** (i.e.: 10.0.3.0/24) is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
 
 
 In `postgresql.conf` change:
