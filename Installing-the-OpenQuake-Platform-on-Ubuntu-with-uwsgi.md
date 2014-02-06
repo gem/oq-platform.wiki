@@ -8,13 +8,13 @@ sudo apt-get install build-essential python-dev python-virtualenv git postgresql
 
 ## Change the PostgreSQL configuration
 
-In `pg_hba.conf` add/change:
+On top the `pg_hba.conf` add:
 
 ```
 local   all             all                                     trust
-host    all             all             10.0.3.0/24             md5
+host    all             all             <cidr-address>          md5
 ```
-Where 10.0.3.0/24 is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
+Where **&lt;cidr-address&gt;** (i.e.: 10.0.3.0/24) is the network containing the **OpenQuake Engine Server** and the **OpenQuake Platform** servers. If both are installed locally on the same machine the "host" line can be skipped.
 
 
 In `postgresql.conf` change:
@@ -60,6 +60,7 @@ cd ~/oq-platform/openquakeplatform/openquakeplatform
 vim local_settings.py
 ```
 See https://github.com/gem/oq-platform/wiki/local_settings.py-template
+
 
 ## Change the GeoServer data security
 ```bash
