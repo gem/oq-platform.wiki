@@ -5,7 +5,10 @@ These are the main steps to install the OpenQuake Platform on Ubuntu 12.04 LTS u
 ```bash
 sudo apt-get install build-essential python-dev python-virtualenv git postgresql-9.1 postgresql-server-dev-9.1 postgresql-9.1-postgis openjdk-6-jre libxml2 libxml2-dev libxslt1-dev libxslt1.1 libblas-dev liblapack-dev curl wget xmlstarlet
 ```
-
+For development purposes:
+```bash
+sudo apt-get install imagemagick
+```
 ## Change the PostgreSQL configuration
 
 On top the `pg_hba.conf` add:
