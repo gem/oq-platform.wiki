@@ -6,6 +6,17 @@ DATABASES = {
         'USER': 'oqplatform',
         'PASSWORD': 'mypassword'
     },
+    'geddb': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'ged',
+        'USER': 'oqplatform',
+        'PASSWORD': 'mypasswordged',
+        'HOST': 'serverIP',
+        'PORT': 5432,
+        'OPTIONS': {
+            'sslmode': 'require',
+        },
+    },
 }
 
 try:
