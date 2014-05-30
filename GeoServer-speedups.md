@@ -29,7 +29,6 @@ export PATH
 1. ```/opt/java/jdk1.7.0_60/jre/```
 2. ```wget http://download.java.net/media/jai/builds/release/1_1_3/jai-1_1_3-lib-linux-amd64-jre.bin```
 3. ```bash jai-1_1_3-lib-linux-amd64-jre.bin```
-4. ```rm /usr/share/geoserver/WEB-INF/lib/jai_*```
 
 ## References:
 * http://docs.geonode.org/en/master/tutorials/admin/production.html
