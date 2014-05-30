@@ -26,7 +26,12 @@ export PATH
 5. ```update-alternatives --set java /opt/java/jdk1.7.0_60/bin/java```
 
 ### Install JAI
-1. /opt/java/jdk1.7.0_60/jre/
-2. wget http://download.java.net/media/jai/builds/release/1_1_3/jai-1_1_3-lib-linux-amd64-jre.bin
-3. bash jai-1_1_3-lib-linux-amd64-jre.bin
-4. rm /usr/share/geoserver/WEB-INF/lib/jai_*
+1. ```/opt/java/jdk1.7.0_60/jre/```
+2. ```wget http://download.java.net/media/jai/builds/release/1_1_3/jai-1_1_3-lib-linux-amd64-jre.bin```
+3. ```bash jai-1_1_3-lib-linux-amd64-jre.bin```
+4. ```rm /usr/share/geoserver/WEB-INF/lib/jai_*```
+
+## References:
+* http://docs.geonode.org/en/master/tutorials/admin/production.html
+* http://boundlessgeo.com/whitepaper/geoserver-production-2/
+* http://docs.geoserver.org/stable/en/user/production/java.html
