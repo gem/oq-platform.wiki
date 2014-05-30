@@ -1,6 +1,7 @@
 ## Production TODO
 
 * Install and configure Postfix
+* ```local_settings.py```:
 
 ```python
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
