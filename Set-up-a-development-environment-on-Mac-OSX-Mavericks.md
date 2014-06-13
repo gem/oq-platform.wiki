@@ -28,4 +28,4 @@ where 'platform' will be the name of the virtual environment.
 
 10. (Optional, some environment may have conflicts with lxml and or numpy) in the setup.py file comments out lxml and or numpy.
 
-11. fab bootstrap
+11. `fab bootstrap`
