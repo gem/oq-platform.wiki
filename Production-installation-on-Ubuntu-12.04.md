@@ -52,4 +52,4 @@ THEME_ACCOUNT_CONTACT_EMAIL = 'info@mydomain.tld'
 ```
 
 ## GeoServer speedups
-See: [https://github.com/gem/oq-platform/wiki/GeoServer-speedups](wiki/GeoServer-speedups)
+See: [wiki/GeoServer-speedups](https://github.com/gem/oq-platform/wiki/GeoServer-speedups)
