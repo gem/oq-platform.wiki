@@ -1,6 +1,6 @@
 **Work in progress**
 
-## nginx example config
+## nginx config example
 ```nginx
 server {
         listen       80;
@@ -51,4 +51,17 @@ server {
                 deny all;
         }
 }
+```
+
+## uWSGI config example
+```nginx
+[uwsgi]
+socket = /tmp/geonode.sock
+vhost = true
+plugins = python
+master = true
+enable-threads = true
+uid = www-data
+wsgi-file = /usr/local/lib/python2.7/dist-packages/openquakeplatform/wsgi.py
+processes = 4
 ```
