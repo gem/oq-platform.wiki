@@ -28,7 +28,7 @@ Then restart PostgreSQL
 
 ## Clone the GitHub repo and sub-modules
 ```bash
-git clone -b geonode2-integration http://github.com/gem/oq-platform.git
+git clone http://github.com/gem/oq-platform.git
 cd ~/oq-platform
 git submodule init
 git submodule update
