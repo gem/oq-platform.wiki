@@ -37,3 +37,19 @@ In `postgresql.conf` change:
 `listen_addresses = '*'`
 
 Then restart PostgreSQL
+
+## Tune local_settings
+
+Customize the ```/etc/openquake/platform/local_settings.py``` as you need; for example add:
+```python
+
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'localhost'
+EMAIL_PORT = 25
+
+DEFAULT_FROM_EMAIL = 'info@mydomain.tld'
+THEME_ACCOUNT_CONTACT_EMAIL = 'info@mydomain.tld'
+```
+
+## GeoServer speedups
+See: [https://github.com/gem/oq-platform/wiki/GeoServer-speedups](wiki/GeoServer-speedups)
