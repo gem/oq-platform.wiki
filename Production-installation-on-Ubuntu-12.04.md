@@ -28,6 +28,7 @@ Then restart PostgreSQL
 
 ## Clone the GitHub repo and sub-modules
 ```bash
+cd ~
 git clone http://github.com/gem/oq-platform.git
 cd ~/oq-platform
 git submodule init
