@@ -38,8 +38,9 @@ git submodule update
 ## Execute the deployment script
 ```bash
 cd ~
-oq-platform/openquakeplatform/bin/deploy.sh --host _serverhost_
+oq-platform/openquakeplatform/bin/deploy.sh --host <serverhost>
 ```
+where ```<serverhost>``` is the FQDN of the server which hosts the installation (i.e. platform.openquake.org)
 
 To see all the ```deploy.sh``` options execute:
 ```
