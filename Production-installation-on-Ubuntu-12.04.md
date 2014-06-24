@@ -21,7 +21,11 @@ To see all the ```deploy.sh``` options execute:
 oq-platform/openquakeplatform/bin/deploy.sh --help
 ```
 
-## Change the PostgreSQL configuration
+## Extra optional steps 
+
+### Change the PostgreSQL configuration
+
+_This must be done if the OpenQuake Platform is used in conjunction with the OpenQuake Engine Server._
 
 On top the `pg_hba.conf` add:
 
@@ -38,7 +42,7 @@ In `postgresql.conf` change:
 
 Then restart PostgreSQL
 
-## Tune local_settings
+### Tune local_settings
 
 Customize the ```/etc/openquake/platform/local_settings.py``` as you need; for example add:
 ```python
@@ -51,5 +55,7 @@ DEFAULT_FROM_EMAIL = 'info@mydomain.tld'
 THEME_ACCOUNT_CONTACT_EMAIL = 'info@mydomain.tld'
 ```
 
-## GeoServer speedups
-See: [wiki/GeoServer-speedups](https://github.com/gem/oq-platform/wiki/GeoServer-speedups)
+### Speedups
+To improve the performances see:
+* [GeoServer speedups](https://github.com/gem/oq-platform/wiki/GeoServer-speedups)
+* [HTTPS using NGiNX and uWSGI](https://github.com/gem/oq-platform/wiki/Using-nginx-and-uWSGI-in-HTTPS)
