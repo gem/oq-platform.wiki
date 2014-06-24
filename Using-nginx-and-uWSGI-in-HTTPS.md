@@ -1,5 +1,9 @@
 **Work in progress**
 
+```bash
+sudo apt-get install nginx uwsgi
+```
+
 ## nginx config example
 ```nginx
 server {
