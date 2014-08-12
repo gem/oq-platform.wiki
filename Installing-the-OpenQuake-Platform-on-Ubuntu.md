@@ -54,12 +54,11 @@ And follow given instructions. At the end
 fab stop
 ```
 
-## Change the python configuration
+## Adjust the python configuration
 ```bash
 cd ~/oq-platform/openquakeplatform/openquakeplatform
 vim local_settings.py
 ```
-See https://github.com/gem/oq-platform/wiki/local_settings.py-template
 
 ## Start GeoServer and Django webserver
 ```bash
