@@ -3,11 +3,7 @@ These are the main steps to install the OpenQuake Platform on Ubuntu 12.04 LTS w
 ## Install the base dependencies
 
 ```bash
-sudo apt-get install build-essential python-dev python-imaging python-virtualenv git postgresql-9.1 postgresql-server-dev-9.1 postgresql-9.1-postgis openjdk-6-jre libxml2 libxml2-dev libxslt1-dev libxslt1.1 libblas-dev liblapack-dev curl wget xmlstarlet
-```
-For development purposes:
-```bash
-sudo apt-get install imagemagick
+sudo apt-get install build-essential python-dev python-imaging python-virtualenv git postgresql-9.1 postgresql-server-dev-9.1 postgresql-9.1-postgis openjdk-6-jre libxml2 libxml2-dev libxslt1-dev libxslt1.1 libblas-dev liblapack-dev curl wget xmlstarlet imagemagick
 ```
 
 ## Change the PostgreSQL configuration
@@ -58,13 +54,11 @@ And follow given instructions. At the end
 fab stop
 ```
 
-## Change the python configuration
+## Adjust the python configuration
 ```bash
 cd ~/oq-platform/openquakeplatform/openquakeplatform
 vim local_settings.py
 ```
-See https://github.com/gem/oq-platform/wiki/local_settings.py-template
-
 
 ## Change the GeoServer data security
 ```bash
