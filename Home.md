@@ -1,5 +1,6 @@
 ## Production
 * [Installing on Ubuntu 12.04] (wiki/Production-installation-on-Ubuntu-12.04)
+* [Speedup Geoserver] (wiki/GeoServer-speedups)
 
 ## Development
 * [Installing from sources on Ubuntu 12.04](wiki/Installing-the-OpenQuake-Platform-on-Ubuntu)
