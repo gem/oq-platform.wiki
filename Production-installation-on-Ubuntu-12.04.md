@@ -9,6 +9,16 @@ git submodule init
 git submodule update
 ```
 
+## Add production data
+Create a folder named ```private_data``` sibling of ```oq-platform``` folder.
+### Vulnerability
+Download complete geographical data information from: [http://ftp.openquake.org/oq-platform/vulnerability/vuln_geo_applicability_data.csv.bz2](http://ftp.openquake.org/oq-platform/vulnerability/vuln_geo_applicability_data.csv.bz2) ( use sha1sum to check the integrity of the file comparing the result with the content of [http://ftp.openquake.org/oq-platform/vulnerability/vuln_geo_applicability_data.csv.bz2.sha1](http://ftp.openquake.org/oq-platform/vulnerability/vuln_geo_applicability_data.csv.bz2.sha1) ).
+
+Decompress the ```vuln_geo_applicability_data.csv.bz2``` file with bunzip2 . 
+
+Copy the file ```vuln_geo_applicability_data.csv``` into ```private_data``` folder .
+
+
 ## Execute the deployment script
 ```bash
 cd ~
