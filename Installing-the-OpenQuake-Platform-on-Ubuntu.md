@@ -41,6 +41,7 @@ virtualenv platform-env
 ## Install the software local dependencies
 ```bash
 cd ~/oq-platform
+pip install numpy==1.6.1
 pip install -e openquakeplatform
 ```
 
