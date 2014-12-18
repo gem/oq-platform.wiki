@@ -23,12 +23,9 @@ In `postgresql.conf` change:
 
 Then restart PostgreSQL
 
-## Clone the GitHub repo and sub-modules
+## Clone the GitHub repo
 ```bash
 git clone http://github.com/gem/oq-platform.git
-cd ~/oq-platform
-git submodule init
-git submodule update
 ```
 
 ## Create the virtualenv
