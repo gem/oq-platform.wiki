@@ -1,12 +1,9 @@
 These are the main steps to install the OpenQuake Platform on Ubuntu 12.04 LTS in a production environment
 
-## Clone the GitHub repo and sub-modules
+## Clone the GitHub repo
 ```bash
 cd ~
 git clone http://github.com/gem/oq-platform.git
-cd ~/oq-platform
-git submodule init
-git submodule update
 ```
 
 ## Add production data
