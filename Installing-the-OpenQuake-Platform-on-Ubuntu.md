@@ -34,7 +34,6 @@ cd ~/oq-platform
 virtualenv platform-env
 . platform-env/bin/activate
 ```
-
 ## Install the software local dependencies
 ```bash
 cd ~/oq-platform
@@ -42,6 +41,13 @@ cd ~/oq-platform
 pip install numpy==1.6.1
 pip install -e openquakeplatform
 ```
+
+## Per-user installation
+If you want to have more than one running **oq-platform** on the same machine at the same time you can follow a *per-user* approach setting, for each user, a group of environment variables:
+
+```GEM_DB_NAME```, ```GEM_DB_USER```, ```GEM_GEONODE_PORT``` and ```GEM_GEOSERVER_PORT```
+
+and than excute ```fab``` commands as usual.
 
 ## Execute bootstrap
 ```bash
