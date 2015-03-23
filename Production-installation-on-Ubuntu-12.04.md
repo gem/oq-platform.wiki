@@ -1,1 +1,1 @@
-Moved here: https://github.com/gem/oq-platform/blob/master/docs/Production-installation-on-Ubuntu-12.04.md
+Moved to https://github.com/gem/oq-platform/blob/master/docs/Production-installation-on-Ubuntu-12.04.md
