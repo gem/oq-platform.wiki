@@ -1,0 +1,1 @@
+Moved to https://github.com/gem/oq-platform/blob/master/docs/GeoServer-speedups.md
